@@ -1,0 +1,28 @@
+package SkillBuilders;
+
+import java.util.Scanner;
+
+public class CountLetters
+{
+    public static void main(String[] args)
+    {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter a phrase: ");
+        String phrase = input.nextLine();
+
+        int letterCount = 0;
+
+        for (int i = 0; i < phrase.length(); i++)
+        {
+            char character = phrase.charAt(i);
+
+            if (Character.isLetter(character))
+            {
+                letterCount++;
+            }
+        }
+
+        System.out.println("Number of letters in the phrase: " + letterCount);
+    }
+}
