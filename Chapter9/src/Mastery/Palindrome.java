@@ -1,3 +1,11 @@
+/*
+
+Program:Palindrome.java          Last Date of this Revision: December 14th 2026
+
+Purpose: Create a Palindrome application that prompts the user for a string and then displays a message indicating whether or not the string is a palindrome
+ 
+
+*/
 package Mastery;
 
 import java.util.Scanner;
@@ -24,3 +32,11 @@ public class Palindrome {
         input.close();
     }
 }
+/*
+Enter a string: tacocat
+tacocat is a palindrome.
+*/
+/*
+Enter a string: hello
+hello is not a palindrome.
+*/
